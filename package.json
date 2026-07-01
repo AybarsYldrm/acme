@@ -1,0 +1,26 @@
+{
+  "name": "@fitfak/acme",
+  "version": "1.0.4",
+  "description": "ACME (RFC 8555) implementation — HTTP-01/DNS-01/TLS-ALPN-01, multi-domain/wildcard, EAB (GTS/ZeroSSL) support, and automatic renewal.",
+  "main": "index.js",
+  "bin": {
+    "acme": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "src/"
+  ],
+  "scripts": {
+    "renew": "node src/renew.js --once",
+    "renew:daemon": "node src/renew.js --daemon"
+  },
+  "keywords": ["acme", "ssl", "tls", "letsencrypt", "gts", "zerossl", "certificate"],
+  "author": {"email": "network@fitfak.net", "name": "Aybars Yıldırım", "url": "https://aybars.net.tr"},
+  "license": "MIT",
+  "dependencies": {
+    "@fitfak/ssl": "^1.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
