@@ -19,7 +19,7 @@ Works with Let's Encrypt, Google Trust Services (GTS), and ZeroSSL.
 ```bash
 npm install @fitfak/acme
    or
-npm update -g @fitfak/acme
+npm install -g @fitfak/acme
 
 ```
 
