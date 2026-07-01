@@ -17,7 +17,9 @@ Works with Let's Encrypt, Google Trust Services (GTS), and ZeroSSL.
 ## Installation
 
 ```bash
-npm install
+npm install @fitfak/acme
+   or
+npm update -g @fitfak/acme
 
 ```
 
